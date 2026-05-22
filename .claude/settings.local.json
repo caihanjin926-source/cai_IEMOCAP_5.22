@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"D:\\\\\\\\Program Files\\\\\\\\Python313\\\\\\\\python.exe\" -c \"import torch; print\\(torch.__version__\\)\")",
+      "Bash(pip list *)",
+      "Bash(ls \"d:\\\\\\\\mobile_test\\\\\\\\cai_IEMOCAP_4.8-main\\\\\\\\4_IEMOCAP - a+T\\\\\\\\\")"
+    ]
+  }
+}

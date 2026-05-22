@@ -1,0 +1,44 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+.env
+.venv
+env/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Images (if not needed in repo)
+*.jpg
+*.png
+*.jpeg
+
+# Large data files
+*.npy
+*.pkl
+
+# Model files
+*.pth
+*.pt
+
+# Dataset folder (only include IEMOCAP_Labels)
+Dataset/*
+!Dataset/IEMOCAP_Labels/
+!Dataset/IEMOCAP_Labels/**
+
+# OS generated files
+.DS_Store
+Thumbs.db
